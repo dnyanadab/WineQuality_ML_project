@@ -1,5 +1,44 @@
-##### Wine quality refers to the combination of production factors and measurable chemical indicators that determine the overall standard of a wine. Understanding the variables that influence wine quality is crucial for winemakers seeking to optimize production processes and enhance consumer satisfaction, as well as for distributors and retailers aiming to maintain product consistency. By analyzing the complex relationships between key physicochemical properties—such as volatile acidity, alcohol content, and chlorides—researchers and industry professionals can uncover actionable insights that guide data-driven decision-making in enology. Previous studies have applied statistical modeling and machine learning algorithms to physicochemical datasets, establishing that chemical composition provides a reliable, objective foundation for predicting sensory quality ratings. 
+# Wine Quality Prediction Using Machine Learning
 
-##### Historically, quality assessment relied heavily on subjective sensory evaluation by human experts—a process prone to personal bias and high operational costs. To address these limitations, recent enological research has increasingly leveraged statistical analysis and machine learning algorithms on objective physicochemical datasets, such as the UCI Wine Quality dataset (add link of dataset here). Prior work has demonstrated that key chemical properties—including volatile acidity, alcohol content, and chlorides—serve as strong predictive indicators of overall sensory scores. By analyzing these key chemical attributes through exploratory data analysis, this project digs into what really makes a wine hold up, uncovers how different chemical properties interact, and sets up a clear, data-driven baseline for predicting wine ratings. 
+## Project Overview
 
-#### WineQuality_ML_project. This contains all the datasets and notebook. You can run the notebook using google colab. 
+This project analyzes the physicochemical properties of red and white wines to identify key predictors of wine quality and evaluate the performance of various machine learning models.
+
+## Dataset
+
+- **Source:** [UCI Wine Quality Dataset](https://archive.ics.uci.edu/dataset/186/wine+quality)
+- **Original observations:** 6,497
+- **Cleaned observations:** 5,320
+- **Input features:** 12
+- **Target:** Low/Medium Quality (≤6) and High Quality (≥7)
+
+## Methodology
+
+- Data Cleaning and Exploratory Data Analysis (EDA)
+- Clustering and Principal Component Analysis (PCA)
+- Naive Bayes and Decision Trees
+- Linear and Logistic Regression
+- AdaBoost, Gradient Boosting, and XGBoost
+- Hyperparameter Tuning, Cross-Validation, and Early Stopping
+- Model Evaluation and Feature Importance Analysis
+
+## Key Results
+
+| Classification Model | Test Accuracy |
+|---|---:|
+| XGBoost | **84.30%** |
+| Gradient Boosting | 83.74% |
+| Decision Tree (Gini) | 82.61% |
+| AdaBoost | 81.39% |
+| Logistic Regression | 81.02% |
+| Naive Bayes | 81.02% |
+
+## Key Findings
+
+- XGBoost achieved the highest test accuracy (84.30%) and balanced accuracy (65.87%).
+- Alcohol, volatile acidity, and sulphates emerged as the most important predictors in XGBoost.
+- Class imbalance remains a challenge in identifying high-quality wines, highlighting the importance of evaluating recall and balanced accuracy alongside overall accuracy.
+
+## Project Website
+
+[Wine Quality Prediction – Complete Analysis and Results](https://wine-quality-prediction.base44.app)
